@@ -1,5 +1,3 @@
-# What Volunteering In India Entails?
-
 India is a land full of thrilling cultures and heritage that leaves its visitors yearning for more. In the past few decades, India has experienced an exciting growth in the economy. As good as this might sound, the Indian subcontinent still faces a myriad of problems. These problems range from poverty, hunger, lack of good education and scarce opportunities for youth and women. This has made India to be a volunteering destination for well-wishers in a bid to uplift the living standards of the larger underprivileged population.
 
 Reasons to [volunteering in India](http://www.volunteerindiaispiice.com).
@@ -34,3 +32,4 @@ It is advisable for volunteers to take into account the Indian cultural sensitiv
 What to do before Travelling to India?
 
 Before travelling, you should ensure you have the required travel documents as well as health insurance in order to be prepared for any emergency.  Vaccinations should be done since you are travelling to a country with different climatic conditions. Always maintain high hygiene standards, consume only clean water and food to avoid any waterborne diseases. Ensure you dress appropriately for the culture and the weather. Volunteering in India is a life changing experience if you take all the required precautions before venturing out.
+visit for more information here: [https://www.volunteerindiaguide.org/](https://www.volunteerindiaguide.org/)
