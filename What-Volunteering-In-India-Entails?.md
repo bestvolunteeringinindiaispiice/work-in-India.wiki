@@ -32,4 +32,4 @@ It is advisable for volunteers to take into account the Indian cultural sensitiv
 What to do before Travelling to India?
 
 Before travelling, you should ensure you have the required travel documents as well as health insurance in order to be prepared for any emergency.  Vaccinations should be done since you are travelling to a country with different climatic conditions. Always maintain high hygiene standards, consume only clean water and food to avoid any waterborne diseases. Ensure you dress appropriately for the culture and the weather. Volunteering in India is a life changing experience if you take all the required precautions before venturing out.
-visit for more information here: [https://www.volunteerindiaguide.org/](https://www.volunteerindiaguide.org/)
+visit for more information here: [https://www.volunteerindiaguide.org/](https://www.volunteerindiaguide.org/) [https://en.wikipedia.org/wiki/Volunteering](https://en.wikipedia.org/wiki/Volunteering)
