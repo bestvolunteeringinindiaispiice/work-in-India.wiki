@@ -1,5 +1,5 @@
 # What makes India special?
-![volunteer travel india](http://www.volunteerindiaispiice.com)
+[https://www.scoopwhoop.com/inothernews/india-going-up/](https://www.scoopwhoop.com/inothernews/india-going-up/)
 
 India as being the mother of history like Mark twain have cited has big achievement in history. But if we could see one big part of that history which is Volunteering, we can totally have another view about this amazing country. 
 Feeling others and being ready to give help without being told to do that, is completely a very gifted and most amazing thing one should acquire. Indians have taught in some part of their life the act of volunteering, and in a result it becomes something that they look forward to do, try, and practice. 
@@ -34,5 +34,5 @@ This initiative is one of several ones who encourage Indians to move on and star
 
 India is special, because its people are special. Its history was solid and educates the citizens for the importance of giving and helping the needs. Indians learn from their history and try as much as they can to truly maintain this sense of volunteering and teaching it to their children. Imagine a country as India where each individual know that he/she has to do something for the other. A country where each one learns to not let her/his citizen brother in need, or his country. The union of the Indian people have been clearly seen in the World War II where many Indians participate as voluntary army, resulting in being the largest and the powerful armed forces in all the participated countries in the war. 
 India has succeeded to maintain one of the greatest powerful tools that can keep it standing; which is the volunteering act. As stated below, Indians taught in accepting each other, and volunteer for the good of their country and for helping people who suffer. 
-visit [ispiice](http://www.volunteerindiaispiice.com) for more information.
+visit [ispiice](http://www.volunteerindiaispiice.com) for more information. or [https://www.volunteerindiaguide.org/](https://www.volunteerindiaguide.org/)
 
